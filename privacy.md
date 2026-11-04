@@ -1,0 +1,49 @@
+---
+title: Jawlyn Privacy Policy
+---
+# Jawlyn Privacy Policy
+
+_Last updated: 4 November 2026_
+
+Jawlyn ("the app", "we") is a face yoga and jawline exercise app made by Vishnu Vidyadharan ("Small Change Big Difference"). This policy explains what the app does with your information. In short: your routines, progress and photos stay on your phone. We don't run accounts and we don't sell your data.
+
+Contact: emailvishnuv@gmail.com
+
+## What stays on your phone
+
+- **Your routines, streaks, reminders, water log and settings.** Stored only on your device. Deleting the app deletes them.
+- **Progress photos.** Taken with your camera and kept inside the app's private storage on your phone. They are never uploaded to us or anyone else. Jawlyn asks for camera access only to take these photos.
+- **Home-screen widgets.** Widgets read your day's progress from storage shared between the app and its widgets on your phone. Nothing is sent off the phone.
+- **Reminders.** Notifications are scheduled on your phone. We don't use a push server.
+
+## Optional photo check (face comparison)
+
+If you turn this on, Jawlyn compares each new face photo with your first and latest photos and tells you if it may be someone else. To do this, it measures the shape of the faces on your phone to make a numeric faceprint. The faceprint exists only in your phone's memory during the check and is deleted right after. It is never saved, never sent to us or anyone else, and never used for ads or analytics. You can turn it off anytime in Profile. It is not offered to anyone we know to be under 18.
+
+## What leaves your phone
+
+**Anonymous usage counters.** If counters are on, the app sends a small event name (for example "finished a session"), the platform (iOS or Android), the week you installed, and whether you opted in. We store only daily totals. There is no device ID, account, IP-based profile or anything that identifies you. The counters are stored with our database provider, Supabase.
+
+**Advertising (free version).** The free version shows ads from Google AdMob. AdMob may collect device identifiers (such as the advertising ID / IDFA), IP address, and ad interaction data to show, measure and limit ads. In the EEA, UK and Switzerland we ask for your consent through Google's consent message first. On iPhone, ads are personalised only if you allow tracking in Apple's prompt. See Google's policy: https://policies.google.com/technologies/partner-sites
+
+**Purchases.** Subscriptions are handled by the Apple App Store or Google Play. We never see your payment details. The app checks your purchase status with the store to unlock Plus.
+
+## What we don't do
+
+- No accounts, no sign-in.
+- No sale of personal data.
+- Face photos and faceprints are never used for ads, analytics or training.
+
+## Children
+
+Jawlyn is not directed to children under 13 (or the minimum age in your country). The photo check is not offered to anyone we know to be under 18.
+
+## Your choices
+
+- Turn off ad personalisation in the consent message, your phone's ad settings, or Apple's tracking prompt.
+- Turn off the photo check in Profile.
+- Delete all your data by deleting the app. We hold no personal data to delete on our side; usage counters are anonymous totals.
+
+## Changes
+
+We'll update this page if the app's data use changes, and change the date above.
