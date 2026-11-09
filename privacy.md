@@ -3,7 +3,7 @@ title: Jawlyn Privacy Policy
 ---
 # Jawlyn Privacy Policy
 
-_Last updated: 4 November 2026_
+_Last updated: 9 November 2026_
 
 Jawlyn ("the app", "we") is a face yoga and jawline exercise app made by Vishnu Vidyadharan ("Small Change Big Difference"). This policy explains what the app does with your information. In short: your routines, progress and photos stay on your phone. We don't run accounts and we don't sell your data.
 
@@ -26,6 +26,8 @@ If you turn this on, Jawlyn compares each new face photo with your first and lat
 
 **Advertising (free version).** The free version shows ads from Google AdMob. AdMob may collect device identifiers (such as the advertising ID / IDFA), IP address, and ad interaction data to show, measure and limit ads. In the EEA, UK and Switzerland we ask for your consent through Google's consent message first. On iPhone, ads are personalised only if you allow tracking in Apple's prompt. See Google's policy: https://policies.google.com/technologies/partner-sites
 
+**Measuring our own ads (Meta).** We advertise Jawlyn on Facebook and Instagram. To see which ads lead people to install and subscribe, the app uses Meta's SDK for App Events. It tells Meta when the app is opened, when you finish the first set-up, when you open the store's purchase sheet, and when you start a free trial or subscription, with the plan, price, currency and the store's order number. Meta's SDK also receives your IP address, basic device information (model, system version, language, time zone), an app-install ID, and your advertising ID: on Android unless you've deleted or reset it in your phone's settings, on iPhone only if you allow tracking in Apple's prompt. We never send Meta your photos, faceprint, goals, workouts, water, habits, measurements, name or anything you type. In the EEA, UK and Switzerland nothing is sent to Meta at all. Nothing is sent for anyone we know may be under 18. How to opt out: on iPhone, choose "Ask App Not to Track"; on Android, delete your advertising ID in Settings → Privacy → Ads; and in Facebook or Instagram, Settings → Accounts Center → Ad preferences → "Activity information from ad partners". Meta's policy: https://www.facebook.com/privacy/policy
+
 **Purchases.** Subscriptions are handled by the Apple App Store or Google Play. We never see your payment details. The app checks your purchase status with the store to unlock Plus.
 
 ## What we don't do
@@ -41,6 +43,7 @@ Jawlyn is not directed to children under 13 (or the minimum age in your country)
 ## Your choices
 
 - Turn off ad personalisation in the consent message, your phone's ad settings, or Apple's tracking prompt.
+- Limit what Meta uses: Apple's tracking prompt, your phone's ad settings, or Meta's "Activity information from ad partners" setting.
 - Turn off the photo check in Profile.
 - Delete all your data by deleting the app. We hold no personal data to delete on our side; usage counters are anonymous totals.
 
